@@ -147,6 +147,11 @@ h1{
     max-height: 300px;
 }
 
+.noborderverticalimg{
+    height: 90%;
+    max-height: 300px;
+}
+
 .noborderimg{
     width: 90%;
     max-width: 500px;
