@@ -8,3 +8,58 @@ Start of the weapons system...
 Minor Stuff:
 Scarf Stretching
 Skeleton Weights for animation
+
+
+Secret:
+Maple Isle theme sneak peek
+
+///
+Welcome back to the Wizard Fella newsletter! As you may know, last month I was unable to make a newsletter due to the lack of amount of things that I made.
+However there was still some stuff last month and there is some stuff this month, which is why I'm calling this newsletter 10+11. Let's get into it!
+
+
+---GRABBABLES---
+You may remember Grabbables. They are object that you can... grab. Well I've made some updates to them.
+[GRABBABLES UI]
+There's now UI that shows up whenever you pick up a Grabbable that shows an icon and also controls for it.
+What's cool is that I can customize the controls and icon and a lot of the behaviour because of the way the Grabbables are made.
+[GRABBABLES MESSING]
+Another big thing, which you might have noticed from the UI, is that there's now an ability to Stash certain grabbables. 
+When Grabbables are stashed it lets you just bring them around with you. 
+If you are holding a grabbable that can be stashed while you already have a stashed grabbable then you can Swap them!
+
+---COMBAT---
+There's been some minor tweaks to make the current combat feel better.
+[COMBAT GIF]
+You can now hold down the attack button to perform the combo instead of having to mash the key.
+Also the Star Attack now locks your rotation with the camera to make it easier to aim.
+And there's some cool little visual things I added :D
+
+---ANIMATIONS---
+I updated some animations
+[OLD IDLE VS NEW IDLE GIF]
+The idle animation is the most noticeable but I also changed the run and jump animations.
+
+---WEAPONS---
+I've been working on Grabbable weapons for Flute. It's turning out really cool so far but is still no finished.
+[SWORD PIC]
+This is a sword that you will be able to find around the levels.
+[SWORD IN GAME]
+And here's a little sneak peek of the sword in action in game :)
+
+---MINOR STUFF---
+
+-Scarf Stretch
+Flute's scarf now stretches as you gain more velocity! This was already a thing however it was really subtle so I amped it up and it looks kinda cool.
+[SCARF STRETCH GIF]
+
+-Filter Weights
+A little technical section here. In the game I have a way to add animations on top of each other with a filter of skeletal bones if necessary.
+However this filter, up until now, was just a ON or OFF type of thing. What if I want to add the animation to the head but only at half the power?
+So now filtered bones also have a number associated with it from 0 to 1 which is the weight.
+[UNRELATED PIC]
+I didn't know what picture to put here so here's a random picture of Flute in editor.
+
+
+
+
