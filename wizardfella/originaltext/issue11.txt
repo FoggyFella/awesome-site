@@ -1,0 +1,10 @@
+THINGS TO MENTION:
+
+Grabbables Rework + Grabbables UI
+Combat Updates
+New Idle Anim
+Start of the weapons system...
+
+Minor Stuff:
+Scarf Stretching
+Skeleton Weights for animation
